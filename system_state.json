@@ -1,0 +1,110 @@
+{
+    "main_list": [
+        {
+            "S. N.": "1",
+            "S.NO": "1",
+            "PARKING SLOT": "C",
+            "ALLOTED TO FLAT NO.": "04",
+            "CAR MAKE": "CRETA",
+            "CHARGES FOR MONTH": "800",
+            "": "",
+            "REMARKS": ""
+        },
+        {
+            "S. N.": "2",
+            "S.NO": "1",
+            "PARKING SLOT": "C",
+            "ALLOTED TO FLAT NO.": "38",
+            "CAR MAKE": "TOYTA",
+            "CHARGES FOR MONTH": "800",
+            "": "",
+            "REMARKS": ""
+        },
+        {
+            "S. N.": "3",
+            "S.NO": "3",
+            "PARKING SLOT": "B",
+            "ALLOTED TO FLAT NO.": "24",
+            "CAR MAKE": "WAGR",
+            "CHARGES FOR MONTH": "800",
+            "": "",
+            "REMARKS": ""
+        },
+        {
+            "S. N.": "4",
+            "S.NO": "3",
+            "PARKING SLOT": "B",
+            "ALLOTED TO FLAT NO.": "18",
+            "CAR MAKE": "DZIRE",
+            "CHARGES FOR MONTH": "800",
+            "": "",
+            "REMARKS": ""
+        },
+        {
+            "S. N.": "5",
+            "S.NO": "5",
+            "PARKING SLOT": "D",
+            "ALLOTED TO FLAT NO.": "30",
+            "CAR MAKE": "NEXON",
+            "CHARGES FOR MONTH": "800",
+            "": "",
+            "REMARKS": "moved from wait list"
+        },
+        {
+            "S. N.": "6",
+            "S.NO": "5",
+            "PARKING SLOT": "D",
+            "ALLOTED TO FLAT NO.": "59",
+            "CAR MAKE": "VENUE",
+            "CHARGES FOR MONTH": "800",
+            "": "",
+            "REMARKS": "moved from wait list"
+        }
+    ],
+    "wait_list": [
+        {
+            "S. N.": "1",
+            "WAIT LIST NO": "1",
+            "FLAT NO.": "35",
+            "CAR MAKE": "DZIRE",
+            "REMARKS": ""
+        },
+        {
+            "S. N.": "2",
+            "WAIT LIST NO": "1",
+            "FLAT NO.": "33",
+            "CAR MAKE": "VENTO",
+            "REMARKS": ""
+        },
+        {
+            "S. N.": "3",
+            "WAIT LIST NO": "3",
+            "FLAT NO.": "64",
+            "CAR MAKE": "SWIFT",
+            "REMARKS": ""
+        },
+        {
+            "S. N.": "4",
+            "WAIT LIST NO": "3",
+            "FLAT NO.": "44",
+            "CAR MAKE": "DZIRE",
+            "REMARKS": ""
+        },
+        {
+            "S. N.": "5",
+            "WAIT LIST NO": "5",
+            "FLAT NO.": "57",
+            "CAR MAKE": "JIMNY",
+            "REMARKS": "moved from the main list"
+        },
+        {
+            "S. N.": "6",
+            "WAIT LIST NO": "5",
+            "FLAT NO.": "48",
+            "CAR MAKE": "CIAZ",
+            "REMARKS": "moved from the main list"
+        }
+    ],
+    "current_date": "July 2026",
+    "other_details": "Copy to \u2013 All the concerned flat owners for information  (NO CHANGE IN MARCH 2026)\nFlat no. 30&59to vacate the parking allotted to them. Flat no.57 &44&48 to park at the \ndesignated slots. If any car parking is not used by the owner, the slot can be withdrawn and re-allotted to the next person on the waiting list.(46 WITHDRAWL)\nIf any unauthorized parking is found within the premises, the owner will have to pay a fine of Rs. 800 per occasion as per decision in the GBM."
+}
